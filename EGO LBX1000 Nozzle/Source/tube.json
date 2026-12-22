@@ -1,0 +1,16 @@
+{
+  "note": "User measured 114.93 mm vertically through the bump axis and 106.95 mm across at the lip. Ellipse, depth profile, wall and stud dimensions are assumptions. Check with the fit gauge first.",
+  "rim_vertical": 114.93,
+  "rim_horizontal": 106.95,
+  "vertical_30_back": 114.93,
+  "horizontal_30_back": 106.95,
+  "tube_wall": 3.0,
+  "stud_width": 10.0,
+  "stud_axial_length": 8.0,
+  "stud_height": 3.5,
+  "rim_to_near_stud_edge": 42.0,
+  "diametral_clearance": 1.0,
+  "stud_clearance_per_side": 4.0,
+  "jet_to_bore_ratio": 0.9,
+  "duct_to_jet_ratio": 1.29
+}

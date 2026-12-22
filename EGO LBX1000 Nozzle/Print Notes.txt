@@ -1,0 +1,66 @@
+EGO LBX1000    /    v01    /    December 22, 2026
+
+Goal
+A wide sweep for dry leaves. This original design replaces the function of the
+missing cone at the end of the long tube. The LBX1000 Version A service drawing
+identifies #23 as tube 2851089001 and #25 as cone nozzle 2851091001. The drawing
+has no fit dimensions. The factory nozzle uses a button latch over a fixed stud.
+
+Start here
+Remove the battery. In Revisions/v01-venturi, open Stud_Setback_Guide.pdf.
+Print at actual size on US Letter and check the two-inch reference. Align zero
+with the open lip and read the near and far edges of the raised stud. A plain
+strip of paper marked at the lip and both edges also works. Lay it flat to measure.
+
+The Rim_Gauge project checks the oval shape as well. Use Gauge.png as a guide.
+Remove the brim. Aim the ruler along the top beside the stud. Slip the ring on
+until the tube lip seats on the ledge without deformation. The ledge is zero.
+Read the two stud edges from directly above. The scale goes to 80 mm. Note any
+looseness or tight spots, especially in the corners of the oval. This checks
+the first 8 mm only. A photo from above with the ruler in place helps show the
+shape and width of the bump. A side view shows the height and any raised ribs.
+
+Fit assumptions
+The user measured 114.93 mm top to bottom and 106.95 mm across at the tube lip,
+with the stud at 12 o'clock. v01 approximates that profile as an ellipse and
+allows 0.50 mm per side. The gauge and sleeve have a 115.93 × 107.95 mm opening.
+The rest of the tube is provisionally modeled with constant section and a 3 mm
+wall. The assumed 10 mm wide, 8 mm long and 3.5 mm high stud occupies 42 to 50 mm
+from the lip. These are placeholders. Revise tube.json after checking the tool.
+
+The straight sleeve uses two ears for a transverse M4 fastener behind the stud.
+The intended 4 mm shank crosses the open slot above the tube, outside the air
+passage. No drilling into the blower is involved. The two ears together span
+42 mm. This differs from the factory release. The actual stud height, head and
+nut clearance, retention strength and fit over the 61.8 mm sleeve are unverified.
+After confirming the measurements, check the Fit_Collar on the unpowered tube
+before committing to a full build. The collar has large windows to save material.
+The full nozzle already has its own integral sleeve.
+
+Air path
+The inner oval transitions to a 94.4 mm round jet. Ten side windows feed the
+space around it inside a 121.7 mm mixing duct. The outlet flares sideways to
+143.8 mm wide by 118.0 mm high. This is a passive air ejector experiment. More
+air over a broader area may cost centerline speed. Entrainment, push force,
+backpressure and sound are unknown. The render colors and arrows are illustrative.
+
+Offline H2D slices
+Bambu PETG Translucent, clear, right 0.4 mm nozzle, textured PEI, 0.20 mm layers,
+4 walls, 3 mm outer brim and supports off. Each 3MF is a separate project.
+Rim_Gauge      15.68 g    1 h 35 min     Verify lip fit and stud position.
+Fit_Collar     61.46 g    2 h 57 min     Check the proposed attachment only.
+Venturi       298.05 g   13 h 03 min     Complete prototype, 244.4 mm long.
+All three meshes are single closed solids. Slices had no warnings or supports.
+No print sent. No physical fit, power, durability or airflow tests performed.
+
+Use the genuine part for powered operation. EGO cautions against unapproved
+attachments and requires battery removal for assembly. See pages 17–19.
+https://pdf.lowes.com/productdocuments/46e2cd7b-b434-4913-a1a9-3a1d10e70abf/72262698.pdf#page=17
+https://powerplusparts.com/products/2851091001
+
+Online references checked for fit on December 22, 2026
+The Vorax short nozzle is sold for this blower. Its listing does not provide
+a mating drawing for the tip of #23. The generic printable EGO Venturi listing
+does not identify the LBX1000 or document its latch. No geometry was imported.
+https://voraxsupply.com/products/short-nozzle-gutter-cleaning-adapter-for-ego-lbx1000-leaf-blower-compact-attachment
+https://3dgo.app/models/makerworld/34120

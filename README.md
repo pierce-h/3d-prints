@@ -18,8 +18,9 @@ Start with the models below. [Library.txt](Library.txt) is the detailed catalog;
 | Cabinet knob jig | [v03 — clear PETG, right nozzle](Cabinet%20Knob%20Jig/Revisions/v03-clear-petg-right/Cabinet_Knob_Jig_v03_Claybourne_Pair_Clear_PETG_Right_TEST_FIT.3mf) | Printed and used successfully; user reports it "worked great" on November 18. Exact final print settings, measured accuracy and long-term wear not reported. Earlier PLA outcome remains unknown. | [Print Notes](Cabinet%20Knob%20Jig/Print%20Notes.txt) |
 | Drawer knob jig | [v01 — single top-edge stop](Drawer%20Knob%20Jig/Revisions/v01-single-edge/Drawer_Knob_Jig_v01_Single_Edge_Clear_PETG_Right_TEST_FIT.3mf) | Job accepted; startup confirmed November 18 about 08:02 CST on PW 3D, clear PETG / right nozzle / AMS A3. Approximately 1h34m / 31.81 g. Completion and physical fit/use pending. | [Print Notes](Drawer%20Knob%20Jig/Print%20Notes.txt) |
 | Shark accessory mount | [v03 — clear PETG, right nozzle](Shark%20Accessory%20Mount/Revisions/v03-clear-petg-right/Shark_Accessory_Mount_v03_One_Piece_Clear_PETG_Right_TEST_FIT.3mf) | One shared backplate with sockets 100 mm apart; unchanged v02 geometry. Slice: about 4h26m / 92 g. Accessory fit and clearance untested; no print sent. | [Print Notes](Shark%20Accessory%20Mount/Print%20Notes.txt) |
+| EGO LBX1000 nozzle | [v01 — oval gauge with ruler](EGO%20LBX1000%20Nozzle/Revisions/v01-venturi/LBX1000_v01_Rim_Gauge_PROTOTYPE.3mf) · [Venturi concept](EGO%20LBX1000%20Nozzle/Revisions/v01-venturi/Preview.png) | Unprinted. Confirm the stud location with the [paper strip](EGO%20LBX1000%20Nozzle/Revisions/v01-venturi/Stud_Setback_Guide.pdf) or gauge. Sleeve, retainer and airflow unverified. | [Print Notes](EGO%20LBX1000%20Nozzle/Print%20Notes.txt) |
 
-Status reflects recorded feedback through November 18, 2026. A successful geometry check or slice does not establish physical fit or load capacity.
+Status reflects recorded feedback through December 22, 2026. A successful geometry check or slice does not establish physical fit or load capacity.
 
 ## Fit samples first
 

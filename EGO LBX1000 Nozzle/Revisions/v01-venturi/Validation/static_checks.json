@@ -1,0 +1,23 @@
+{
+  "Fit_Collar": {
+    "stud_sweep_overlap_mm3": 0.0,
+    "tube_sweep_overlap_mm3": 0.0,
+    "shank_interference_mm3": 0.0,
+    "seated_pin_stud_interference_mm3": 0.0,
+    "stud_pin_intersection_after_4mm_pull_mm3": 41.92818295807275
+  },
+  "Venturi": {
+    "stud_sweep_overlap_mm3": 0.0,
+    "tube_sweep_overlap_mm3": 0.0,
+    "shank_interference_mm3": 0.0,
+    "seated_pin_stud_interference_mm3": 0.0,
+    "stud_pin_intersection_after_4mm_pull_mm3": 41.92818295807275
+  },
+  "gauge_tube_and_stud_overlap_mm3": 7.019269896315906e-16,
+  "gauge_stop_overlap_after_1mm_mm3": 851.5884841676225,
+  "gauge_pitch_mm": 1,
+  "gauge_tick_count": 80,
+  "secondary_air_paths_clear": 10,
+  "primary_and_outlet_clear": true,
+  "scope": "Nominal CAD only. Actual shape behind rim, lug, retention and airflow unverified."
+}

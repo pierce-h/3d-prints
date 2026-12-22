@@ -1,0 +1,16 @@
+{
+  "project": "LBX1000_v01_Venturi_PROTOTYPE.3mf",
+  "sha256": "743a8fea1e9cc636d770bfae6f90c95e4fee01080da44286531a0ca877c6257d",
+  "slicer_version": "02.09.01.70",
+  "printer": "Bambu Lab H2D",
+  "material": "Bambu PETG Translucent, clear",
+  "nozzle": "right / 2",
+  "layer_height_mm": 0.2,
+  "walls": 4,
+  "outer_brim_mm": 3,
+  "support_toolpaths": false,
+  "seconds": 46996,
+  "grams": 298.05,
+  "warnings": "",
+  "status": "Offline slice only. Static fit unverified."
+}

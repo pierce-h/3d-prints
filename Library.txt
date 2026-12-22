@@ -1,5 +1,5 @@
 3D PRINT MODEL LIBRARY
-Updated: November 18, 2026
+Updated: December 22, 2026
 
 SCREWDRIVER HOLDER
 Latest revision: v02 — eight left-side holes, 5/8 inch (15.875 mm) straight through.
@@ -252,6 +252,23 @@ Print details, source attribution and fit checks:
 Shark Accessory Mount/Print Notes.txt
 Receiver by jverlenich; cabinet remix retains CC BY-NC-SA 4.0.
 The separate v01 holders and v02 one-piece PLA project remain archived unchanged.
+
+
+EGO LBX1000 NOZZLE
+Latest revision: v01 — oval inlet, ten side ports and a wide outlet for dry leaves.
+Status: FIT PROTOTYPE. The two rim spans are measured. The stud, depth profile
+and tube wall are estimates. No print sent. Fit, retention and airflow untested.
+
+Start with the paper guide or oval gauge with integral millimeter scale:
+EGO LBX1000 Nozzle/Revisions/v01-venturi/Stud_Setback_Guide.pdf
+EGO LBX1000 Nozzle/Revisions/v01-venturi/LBX1000_v01_Rim_Gauge_PROTOTYPE.3mf
+EGO LBX1000 Nozzle/Revisions/v01-venturi/Gauge.png
+
+After confirming the stud location and sleeve shape, check the collar first:
+EGO LBX1000 Nozzle/Revisions/v01-venturi/LBX1000_v01_Fit_Collar_PROTOTYPE.3mf
+EGO LBX1000 Nozzle/Revisions/v01-venturi/LBX1000_v01_Venturi_PROTOTYPE.3mf
+EGO LBX1000 Nozzle/Revisions/v01-venturi/Preview.png
+EGO LBX1000 Nozzle/Print Notes.txt
 
 
 HOW THIS LIBRARY IS ORGANIZED

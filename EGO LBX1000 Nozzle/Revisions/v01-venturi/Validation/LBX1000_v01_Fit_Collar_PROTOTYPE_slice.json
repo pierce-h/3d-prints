@@ -1,0 +1,16 @@
+{
+  "project": "LBX1000_v01_Fit_Collar_PROTOTYPE.3mf",
+  "sha256": "573c255ead3f2e079db8e0c33f813e72696fd6729b8bab0d59259a5104fd79e8",
+  "slicer_version": "02.09.01.70",
+  "printer": "Bambu Lab H2D",
+  "material": "Bambu PETG Translucent, clear",
+  "nozzle": "right / 2",
+  "layer_height_mm": 0.2,
+  "walls": 4,
+  "outer_brim_mm": 3,
+  "support_toolpaths": false,
+  "seconds": 10598,
+  "grams": 61.46,
+  "warnings": "",
+  "status": "Offline slice only. Static fit unverified."
+}

@@ -1,0 +1,64 @@
+{
+  "inputs_mm": {
+    "note": "User measured 114.93 mm vertically through the bump axis and 106.95 mm across at the lip. Ellipse, depth profile, wall and stud dimensions are assumptions. Check with the fit gauge first.",
+    "rim_vertical": 114.93,
+    "rim_horizontal": 106.95,
+    "vertical_30_back": 114.93,
+    "horizontal_30_back": 106.95,
+    "tube_wall": 3.0,
+    "stud_width": 10.0,
+    "stud_axial_length": 8.0,
+    "stud_height": 3.5,
+    "rim_to_near_stud_edge": 42.0,
+    "diametral_clearance": 1.0,
+    "stud_clearance_per_side": 4.0,
+    "jet_to_bore_ratio": 0.9,
+    "duct_to_jet_ratio": 1.29
+  },
+  "sleeve_height": 115.93,
+  "sleeve_width": 107.95,
+  "stud_center_from_lip": 46.0,
+  "cross_pin_diameter": 4.0,
+  "insertion_depth": 61.8,
+  "jet_id": 94.37770729891673,
+  "mixing_duct_id": 121.74724241560259,
+  "outlet_width": 143.78632462404565,
+  "outlet_height": 117.97213412364592,
+  "primary_area_fraction": 0.81,
+  "port_count": 10,
+  "objects": {
+    "Rim_Gauge": {
+      "extents_mm": [
+        120.93000030517578,
+        112.3499984741211,
+        87.0
+      ],
+      "triangles": 5786,
+      "volume_cm3": 13.350992273959491,
+      "watertight": true,
+      "body_count": 1
+    },
+    "Fit_Collar": {
+      "extents_mm": [
+        128.43000030517578,
+        116.55000305175781,
+        68.05000305175781
+      ],
+      "triangles": 7824,
+      "volume_cm3": 53.01354944287986,
+      "watertight": true,
+      "body_count": 1
+    },
+    "Venturi": {
+      "extents_mm": [
+        129.1886215209961,
+        150.38632202148438,
+        244.44332885742188
+      ],
+      "triangles": 46984,
+      "volume_cm3": 255.0129124853091,
+      "watertight": true,
+      "body_count": 1
+    }
+  }
+}

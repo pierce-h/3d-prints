@@ -1,0 +1,16 @@
+{
+  "project": "LBX1000_v01_Rim_Gauge_PROTOTYPE.3mf",
+  "sha256": "077ca7604929f7cf79b78f46e4d75404c75b52b978b104b05a11176516bd747d",
+  "slicer_version": "02.09.01.70",
+  "printer": "Bambu Lab H2D",
+  "material": "Bambu PETG Translucent, clear",
+  "nozzle": "right / 2",
+  "layer_height_mm": 0.2,
+  "walls": 4,
+  "outer_brim_mm": 3,
+  "support_toolpaths": false,
+  "seconds": 5723,
+  "grams": 15.68,
+  "warnings": "",
+  "status": "Offline slice only. Static fit unverified."
+}
